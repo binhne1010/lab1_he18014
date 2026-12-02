@@ -1,0 +1,105 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  background: #f4f6f4;
+}
+
+.profile-card {
+  width: min(100%, 500px);
+  overflow: hidden;
+  border: 1px solid #e1e6e2;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.profile-avatar {
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #edf3ee;
+  object-fit: cover;
+}
+
+.profile-identity {
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.profile-identity h1 {
+  margin: 0;
+  color: #26372f;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.student-id {
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.information {
+  padding: 18px 20px 20px;
+}
+
+.information h2,
+.friends-heading h3 {
+  margin: 0 0 12px;
+  color: #26372f;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.information-list {
+  margin: 0;
+}
+
+.information-row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid #f0f2f0;
+  font-size: 13px;
+}
+
+.information-row dt {
+  color: #7a857e;
+}
+
+.information-row dd {
+  margin: 0;
+  color: #34453a;
+}
+
+.friends-section {
+  margin: 0 20px;
+  padding: 17px 0 18px;
+  border-top: 1px solid #edf0ed;
+}
+
+.section-heading,
+.friends-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+
+
+
